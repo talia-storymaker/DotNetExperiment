@@ -1,0 +1,19 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home";
+}
+
+<main>
+    <h1 class="display-4">Daily Planet Staff Directory</h1>
+
+    <h2>Staff</h2>
+    <ul>
+        @foreach (var person in Model.Staff)
+        {
+            <li><strong>@person.Name</strong> — @person.Age years old, @person.Occupation</li>
+        }
+    </ul>
+
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</main>
